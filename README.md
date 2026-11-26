@@ -7,6 +7,7 @@
   San Diego, CA &nbsp;|&nbsp;
   <a href="mailto:sridharnikitha23@gmail.com">sridharnikitha23@gmail.com</a> &nbsp;|&nbsp;
   <a href="https://www.linkedin.com/in/nikithasridhar/">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://nikithams2020.github.io/nikithams2020/">Portfolio</a> &nbsp;|&nbsp;
   <a href="https://github.com/nikithams2020">GitHub</a>
 </p>
 
