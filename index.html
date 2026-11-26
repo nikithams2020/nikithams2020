@@ -96,6 +96,9 @@ mark.m{background:linear-gradient(transparent 55%,var(--butter) 55%);color:inher
 [data-theme="dark"] .monogram,.monogram{--mono-ink:var(--butter-ink);}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .monogram{background:var(--surface-2);color:var(--ink);}}
 :root[data-theme="dark"] .monogram{background:var(--surface-2);color:var(--ink);}
+.monogram.photo{overflow:hidden;padding:0;}
+.monogram.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.monogram.photo span,.monogram.photo::after{display:none;}
 h1{font-family:var(--f-head);font-weight:800;font-size:clamp(2.2rem,5.6vw,4rem);line-height:1;letter-spacing:-.035em;}
 .role{font-family:var(--f-head);font-weight:600;font-size:clamp(1.05rem,2.1vw,1.35rem);color:var(--primary);margin-top:.6rem;}
 .loc{font-family:var(--f-mono);font-size:.76rem;color:var(--muted);margin-top:.5rem;}
@@ -285,7 +288,7 @@ footer{background:var(--band);color:var(--band-muted);border-top:1px solid var(-
 <section class="hero" id="about" aria-labelledby="h1">
   <div class="wrap">
     <div class="id-row">
-      <div class="monogram" aria-hidden="true">NS</div>
+      <div class="monogram photo"><img src="https://avatars.githubusercontent.com/u/102404042?s=400&amp;u=f2d6fab7013bb94c66de8e85d9096ddaf7f19c09&amp;v=4" alt="Nikitha Sridhar" width="400" height="400" onerror="this.parentNode.classList.remove('photo');this.remove()"><span aria-hidden="true">NS</span></div>
       <div>
         <h1 id="h1">Nikitha Sridhar</h1>
         <p class="role">Data Scientist</p>
